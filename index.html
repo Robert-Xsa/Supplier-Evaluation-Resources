@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplier Evaluation Downloads</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --text-color: #333;
+            --light-gray: #f9f9f9;
+            --medium-gray: #7f8c8d;
+            --border-color: #ecf0f1;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            padding: 0;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            flex: 1;
+        }
+        
+        h1 {
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: clamp(1.5rem, 4vw, 2rem);
+        }
+        
+        h2 {
+            color: var(--secondary-color);
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+        
+        .download-card {
+            background: var(--light-gray);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .download-card:hover {
+            transform: translateY(-3px);
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+        
+        .download-btn:hover {
+            background: #2980b9;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .file-info {
+            font-size: 0.85rem;
+            color: var(--medium-gray);
+            margin-top: 8px;
+        }
+        
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            width: 100%;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .designer-credit {
+            font-style: italic;
+            margin-top: 10px;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .download-card {
+                padding: 15px;
+            }
+            
+            .download-btn {
+                display: block;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.1rem;
+            }
+            
+            .download-btn {
+                padding: 10px 15px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Supplier Evaluation Resources</h1>
+
+        <div class="download-card">
+            <h2>Task Required</h2>
+            <p>Task required</p>
+            <a href="https://drive.google.com/file/d/1oa1QtuMErWx0ryhp8lOUmojLwrWG9xh4/view?usp=sharing" class="download-btn">Download Task Required</a>
+            <div class="file-info">Last updated: 2025-08-17</div>
+        </div>
+        
+        <div class="download-card">
+            <h2>Dataset</h2>
+            <p>Complete supplier evaluation data in Excel format</p>
+            <a href="https://docs.google.com/spreadsheets/d/13JZKyR0-ZmCiFVZidPBQ_YpeLuzYJV6V/edit?usp=sharing&ouid=110130273899738689048&rtpof=true&sd=true" class="download-btn">Download Dataset (XLSX)</a>
+            <div class="file-info">Last updated: 2025-08-17</div>
+        </div>
+        
+        <div class="download-card">
+            <h2>Interactive Dashboard</h2>
+            <p>Excel file with pivot tables and dynamic visualizations</p>
+            <a href="https://docs.google.com/spreadsheets/d/10lK1TelQajc-YtpkLPml3zXbDyc2oMin/edit?usp=sharing&ouid=110130273899738689048&rtpof=true&sd=true" class="download-btn">Download Dashboard (XLSX)</a>
+            <div class="file-info">Requires Excel 2016+</div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Lumen Supplier Evaluation Program</p>
+            <div class="designer-credit">Designed by: Robert Gembe | Data Analysis Team Member</div>
+        </div>
+    </footer>
+</body>
+</html>
